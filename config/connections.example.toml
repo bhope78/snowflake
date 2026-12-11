@@ -1,0 +1,6 @@
+# Copy to config/connections.toml and fill in. That file is git-ignored.
+[portfolio]
+account = "<ORGNAME-ACCOUNTNAME>"
+user = "<USERNAME>"
+authenticator = "oauth_authorization_code"   # browser login, no password stored
+client_store_temporary_credential = false     # don't cache tokens in the OS keychain

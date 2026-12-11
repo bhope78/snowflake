@@ -1,0 +1,6 @@
+config/connections.toml
+logs/
+*.csv
+*.zip
+*.gz
+.DS_Store
